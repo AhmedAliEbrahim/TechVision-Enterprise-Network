@@ -106,21 +106,20 @@ The following tests were performed:
 - OSPF neighbor adjacency and route verification.
 - HSRP gateway failover and recovery.
 
+
 ### Project Structure
 
 ```text
-TechVision-Enterprise/
-├── 01-Network-Design/
-├── 02-Packet-Tracer/
-│   └── TechVision-Enterprise.pkt
-├── 03-Configurations/
-│   ├── 01-Core-Switches/
-│   ├── 02-Access-Switches/
-│   └── 03-Routers/
-├── 04-Testing/
-├── 05-Screenshots/
-└── 06-Documentation/
+TechVision-Enterprise-Network/
+├── Documentation/
+│   └── TechVision-Enterprise-Technical-Report.docx
+├── Screenshots/
+├── Testing/
+└── README.md
 ```
+
+Note: Device configurations and the original Cisco Packet Tracer project are maintained locally and are not included in this public repository for security reasons.
+
 
 ### Tools and Platforms
 
